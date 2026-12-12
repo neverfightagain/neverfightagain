@@ -1,8 +1,6 @@
-<div align="center">
+<div align="left">
 
-# neverfightagain
-
-Full-Stack Web Developer · KPI (FICT) · Kyiv, Ukraine
+# Hi!👋
 
 </div>
 
