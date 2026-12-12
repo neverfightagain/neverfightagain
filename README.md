@@ -18,7 +18,7 @@ Alongside traditional development, I actively work with **AI-native and agentic 
 
 ### Stack
 
-<p align="left">
+<p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,nodejs,c,postgres,docker,git,githubactions,linux" alt="Tech Stack" />
   </a>
