@@ -16,9 +16,7 @@ Alongside traditional development, I actively work with **AI-native and agentic 
 - **Agentic Development:** Hands-on experience working with **Claude Code**, **Antigravity**, **Codex**, **OpenCode**, and other agentic coding tools — structuring prompts, specs, and workflows to ship features faster while keeping code quality high.
 - **CS & Systems Foundations:** Studying algorithms, data structures, and low-level programming in **C**, working daily in a **Linux** environment with **Git**, **Docker**, and **GitHub Actions**.
   
-<p align="center">
-### Stack
-</p>
+<h3 align="center">Stack</h3>
 
 <p align="center">
   <a href="https://skillicons.dev">
