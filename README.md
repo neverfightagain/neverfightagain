@@ -1,10 +1,8 @@
 <div align="left">
 
-# Hi!👋
+# Hello!👋
 
 </div>
-
----
 
 ### About Me
 
